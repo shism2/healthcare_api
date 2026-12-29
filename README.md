@@ -73,6 +73,7 @@ shapes, pagination, 429 and 5xx retries, malformed bodies, giving up, and incomp
   program's live output: 20 high risk, 9 fever, 8 data quality.
 - *Checked that the tests can fail.* 13 deliberate mistakes in the scoring rules, such as `>=` changed
   to `>` at each threshold, were each caught by at least one test.
+- *Submitted once.* The assessment API scored the lists 100/100 on the first attempt.
 
 **Edge cases tried on purpose:** `150/`, `/90`, `120/80/60`, `NaN`, infinity, `True` as an age (Python
 counts it as 1), a duplicate record hiding a missing one, a record with no ID, and a 200 response
